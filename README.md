@@ -39,7 +39,10 @@
 - [x] Перечисления Enum – 11 декабря
 - [x] Дата и время – 15 декабря
 - [x] Работа с JSON – 18 декабря
+- [x] Unit тесты – 22 декабря
 
 ## Запуск
 
 ```bash
+git clone https://github.com/A-Petrovski/kotlin-course.git
+```
